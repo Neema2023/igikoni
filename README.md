@@ -3,7 +3,7 @@
 Igikoni means "kitchen" in Kinyarwanda. It is a recipe website where you can search recipes, browse them by meal type and tag, read full recipes, and save your favourites.
 
 
-- **GitHub repository:** 
+- **GitHub repository:** https://github.com/Neema2023/igikoni.git
 - **Live site (Vercel):**
 
 **Built with:** Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4
