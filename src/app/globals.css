@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+/* Palette taken from the Rwandan flag (sky blue, sun yellow, green) plus a chili red for "love" and "hard". */
+@theme inline {
+  --color-ink: #14231b;
+  --color-muted: #52665a;
+  --color-paper: #f4f8f3;
+  --color-mist: #dde8e0;
+  --color-mint: #e1f0e6;
+  --color-leaf: #1f7a46;
+  --color-leaf-deep: #123a25;
+  --color-sky: #0a7db8;
+  --color-sky-soft: #d9eefa;
+  --color-sun: #fad201;
+  --color-sun-soft: #fff4b8;
+  --color-chili: #d2401f;
+  --color-chili-soft: #fde3dc;
+
+  --font-display: var(--font-bricolage), ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-figtree), ui-sans-serif, system-ui, sans-serif;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-sky);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.skeleton {
+  background: var(--color-mist);
+  animation: pulse 1.6s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  50% {
+    opacity: 0.5;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .skeleton {
+    animation: none;
+  }
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+}
+
+.flag-stripe {
+  height: 6px;
+  background: linear-gradient(90deg, var(--color-sky) 0 50%, var(--color-sun) 50% 75%, var(--color-leaf) 75% 100%);
+}
